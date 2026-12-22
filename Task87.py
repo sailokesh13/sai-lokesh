@@ -1,0 +1,9 @@
+basic = float(input("Enter basic salary: "))
+hra = basic * 20 / 100
+da = basic * 10 / 100
+gross = basic + hra + da
+deduction = gross * 5 / 100
+net = gross - deduction
+print("Gross Salary =", gross)
+print("Deduction =", deduction)
+print("Net Salary =", net)
